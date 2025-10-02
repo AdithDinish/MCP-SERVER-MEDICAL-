@@ -1,0 +1,17 @@
+[project]
+name = "mcp-server-med"
+version = "0.1.0"
+description = "Medical MCP Server providing comprehensive drug information and discovery tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp[cli]>=1.15.0",
+    "fastmcp>=0.9.0",
+]
+
+[project.scripts]
+mcp-server-med = "main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

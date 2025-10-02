@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "D:/MCP SERVER MED"
+      ]
+    },
+    "devto-platform": {
+      "command": "C:/Users/nandh/.local/bin/uv.exe",
+      "args": [
+        "--directory",
+        "D:/MCP SERVER MED",
+        "run",
+        "main.py",
+        "--inspector"
+      ]
+    }
+  }
+}
